@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.aforja.check.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "forjacheck.refmap.json",
+  "client": [
+    "ClientConnectionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

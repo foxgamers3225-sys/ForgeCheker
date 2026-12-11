@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "forjacheck",
+  "version": "${version}",
+  "name": "ForjaCheck",
+  "description": "Verificação do servidor A Forja: informa ao servidor quais mods e resource packs estão ativos. Não lê nada fora do Minecraft.",
+  "authors": [
+    "A Forja"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.aforja.check.ForjaCheckClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "forjacheck.mixins.json"
+  ]
+}
